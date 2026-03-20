@@ -46,7 +46,7 @@ Add to your Claude Desktop `mcpServers` config:
 ### Claude Code
 
 ```bash
-claude mcp add git-ref-resolver -- uvx --from "git+https://github.com/tescalada/git-ref-resolver-mcp.git" git-ref-resolver-mcp
+claude mcp add --scope user git-ref-resolver -- uvx --from "git+https://github.com/tescalada/git-ref-resolver-mcp.git" git-ref-resolver-mcp
 ```
 
 ## MCP Tools
